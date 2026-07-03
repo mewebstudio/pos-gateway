@@ -6,6 +6,7 @@
 
     <name>Java Pos Gateway</name>
     <description>Java payment gateway library for Turkish banks</description>
+    <url>https://github.com/mewebstudio/pos-gateway</url>
     <groupId>com.mewebstudio</groupId>
     <artifactId>pos-gateway</artifactId>
     <version>0.1.0</version>
@@ -155,6 +156,14 @@
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-javadoc-plugin</artifactId>
                 <version>${maven-javadoc-plugin.version}</version>
+                <executions>
+                    <execution>
+                        <id>attach-javadocs</id>
+                        <goals>
+                            <goal>jar</goal>
+                        </goals>
+                    </execution>
+                </executions>
                 <configuration>
                     <source>17</source>
                     <encoding>UTF-8</encoding>
