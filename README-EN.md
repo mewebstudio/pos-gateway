@@ -43,8 +43,8 @@ all responses are normalized to the same structure.
 - [Order Model](#order-model)
 - [Response Handling](#response-handling)
 - [Exception Handling](#exception-handling)
-- [Running the Examples Server](#running-the-examples-server)
 - [Example Spring Boot Application](#example-spring-boot-application)
+- [Running the Examples Server](#running-the-examples-server)
 - [Differences Between Payment Models](#differences-between-payment-models)
 - [Differences Between Cancel and Refund](#differences-between-cancel-and-refund)
 - [Differences Between Authorization Types](#differences-between-authorization-types)
@@ -887,25 +887,6 @@ RuntimeException
 
 ---
 
-## Running the Examples Server
-
-The `pos-gateway-example` project is a standalone Spring Boot 4.1.0 application demonstrating all gateway operations.
-
-```bash
-cd pos-gateway-example
-mvn spring-boot:run
-```
-
-The server starts on `http://localhost:8080`.
-
----
-
-## Example Spring Boot Application
-
-The [pos-gateway-example](https://github.com/mewebstudio/pos-gateway-example) project is a standalone Spring Boot 4.1.0 application demonstrating all gateway operations.
-
----
-
 ## Differences Between Payment Models
 
 ### When to use which model
@@ -959,6 +940,25 @@ Some gateways support partial refunds — set the `amount` field to the portion 
 4. If order is cancelled before capture → cancel()
    → Block is released
 ```
+
+---
+
+## Example Spring Boot Application
+
+The [pos-gateway-example](https://github.com/mewebstudio/pos-gateway-example) project is a standalone Spring Boot 4.1.0 application demonstrating all gateway operations.
+
+---
+
+## Running the Examples Server
+
+The `pos-gateway-example` project is a standalone Spring Boot 4.1.0 application demonstrating all gateway operations.
+
+```bash
+cd pos-gateway-example
+mvn spring-boot:run
+```
+
+The server starts on `http://localhost:8080`.
 
 Pre-auth is only available in NonSecure mode. It is useful when you want to
 verify the card and reserve funds without immediately charging the customer.

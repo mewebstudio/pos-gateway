@@ -43,9 +43,9 @@ tüm yanıtlar aynı yapıya normalize edilir.
 - [Sipariş Modeli](#sipariş-modeli)
 - [Yanıt İşleme](#yanıt-işleme)
 - [Hata Yönetimi](#hata-yönetimi)
+- [Örnek Spring Boot Uygulaması](#örnek-spring-boot-uygulaması)
 - [Örnek Sunucuyu Çalıştırma](#örnek-sunucuyu-çalıştırma)
 - [Ödeme Modelleri Arasındaki Farklar](#ödeme-modelleri-arasındaki-farklar)
-- [Örnek Spring Boot Uygulaması](#örnek-spring-boot-uygulaması)
 - [İptal ve İade Arasındaki Farklar](#i̇ptal-ve-i̇ade-arasındaki-farklar)
 - [Yetkilendirme Tipleri Arasındaki Farklar](#yetkilendirme-tipleri-arasındaki-farklar)
 
@@ -880,19 +880,6 @@ RuntimeException
 
 ---
 
-## Örnek Sunucuyu Çalıştırma
-
-`pos-gateway-example` projesi, tüm gateway işlemlerini gösteren bağımsız bir Spring Boot 4.1.0 uygulamasıdır.
-
-```bash
-cd pos-gateway-example
-mvn spring-boot:run
-```
-
-Sunucu `http://localhost:8080` adresinde başlar.
-
----
-
 ## Ödeme Modelleri Arasındaki Farklar
 
 ### Hangi modeli ne zaman kullanmalı
@@ -908,12 +895,6 @@ Sunucu `http://localhost:8080` adresinde başlar.
 - **3D Secure**'da doğrulama eklenir, ancak tahsili yine sunucunuz gerçekleştirir.
 - **3D Pay** sorumluluğunuzu azaltır — ödemeyi banka yapar, siz yalnızca onaylarsınız.
 - **3D Host** yeni entegrasyonlar için önerilir — kart giriş sayfasını banka barındırır, PCI kapsamınızı en aza indirir.
-
----
-
-## Örnek Spring Boot Uygulaması
-
-[pos-gateway-example](https://www.github.com/mewebstudio/pos-gateway-example) projesi, tüm gateway işlemlerini gösteren bağımsız bir Spring Boot 4.1.0 uygulamasıdır.
 
 ---
 
@@ -952,6 +933,25 @@ Bazı gateway'ler kısmi iade destekler — iade edilecek kısmı `amount` alan�
 4. Tahsil öncesi sipariş iptal edilirse → cancel()
    → Blok kaldırılır
 ```
+
+---
+
+## Örnek Spring Boot Uygulaması
+
+[pos-gateway-example](https://www.github.com/mewebstudio/pos-gateway-example) projesi, tüm gateway işlemlerini gösteren bağımsız bir Spring Boot 4.1.0 uygulamasıdır.
+
+---
+
+## Örnek Sunucuyu Çalıştırma
+
+`pos-gateway-example` projesi, tüm gateway işlemlerini gösteren bağımsız bir Spring Boot 4.1.0 uygulamasıdır.
+
+```bash
+cd pos-gateway-example
+mvn spring-boot:run
+```
+
+Sunucu `http://localhost:8080` adresinde başlar.
 
 Ön provizyon yalnızca NonSecure modunda kullanılabilir. Müşteriyi anında tahsil etmeden
 kartı doğrulamak ve fonu rezerve etmek istediğinizde idealdir.
