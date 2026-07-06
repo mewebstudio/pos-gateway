@@ -43,11 +43,11 @@ all responses are normalized to the same structure.
 - [Order Model](#order-model)
 - [Response Handling](#response-handling)
 - [Exception Handling](#exception-handling)
-- [Example Spring Boot Application](#example-spring-boot-application)
-- [Running the Examples Server](#running-the-examples-server)
 - [Differences Between Payment Models](#differences-between-payment-models)
 - [Differences Between Cancel and Refund](#differences-between-cancel-and-refund)
 - [Differences Between Authorization Types](#differences-between-authorization-types)
+- [Example Spring Boot Application](#example-spring-boot-application)
+- [Running the Examples Server](#running-the-examples-server)
 
 ---
 

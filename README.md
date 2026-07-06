@@ -43,11 +43,11 @@ tüm yanıtlar aynı yapıya normalize edilir.
 - [Sipariş Modeli](#sipariş-modeli)
 - [Yanıt İşleme](#yanıt-işleme)
 - [Hata Yönetimi](#hata-yönetimi)
-- [Örnek Spring Boot Uygulaması](#örnek-spring-boot-uygulaması)
-- [Örnek Sunucuyu Çalıştırma](#örnek-sunucuyu-çalıştırma)
 - [Ödeme Modelleri Arasındaki Farklar](#ödeme-modelleri-arasındaki-farklar)
 - [İptal ve İade Arasındaki Farklar](#i̇ptal-ve-i̇ade-arasındaki-farklar)
 - [Yetkilendirme Tipleri Arasındaki Farklar](#yetkilendirme-tipleri-arasındaki-farklar)
+- [Örnek Spring Boot Uygulaması](#örnek-spring-boot-uygulaması)
+- [Örnek Sunucuyu Çalıştırma](#örnek-sunucuyu-çalıştırma)
 
 ---
 
